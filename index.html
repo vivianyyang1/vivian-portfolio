@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivian Yang | Product &amp; Program Management</title>
+<meta name="description" content="Vivian Yang: aspiring product manager, Management Engineering student at the University of Waterloo, and varsity swimmer.">
+<meta name="theme-color" content="#FFD7AE">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="projects.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body class="paper">
+<a class="skip" href="#view">Skip to content</a>
+
+<header class="site-header wrap">
+  <a class="brand hand" href="#home">vivian yang</a>
+  <nav aria-label="Main">
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#work" data-nav="work">Work experience</a>
+    <a href="#projects" data-nav="projects">Projects</a>
+    <a href="#about" data-nav="about">About</a>
+  </nav>
+</header>
+
+<div id="stage">
+  <main id="view" tabindex="-1">
+    <noscript><div class="wrap"><p>This site needs JavaScript. You can reach Vivian at <a href="mailto:vivianwanyang@gmail.com">vivianwanyang@gmail.com</a> or on <a href="https://linkedin.com/in/vivian-yyang1">LinkedIn</a>.</p></div></noscript>
+  </main>
+  <div id="layer" class="paper" aria-hidden="true"></div>
+  <img id="swimmer" src="images/fish.png" alt="" aria-hidden="true">
+</div>
+
+<footer class="site-footer wrap">
+  <span class="links">
+    <a href="mailto:vivianwanyang@gmail.com">vivianwanyang@gmail.com</a>
+    <a href="https://linkedin.com/in/vivian-yyang1" rel="noopener">LinkedIn</a>
+  </span>
+</footer>
+
+<!-- ============ PAGES (edit the words here) ============ -->
+
+<template id="tpl-home">
+<section class="page home">
+  <div class="wrap hero">
+    <div class="hero-text">
+      <h1 class="ransom" tabindex="-1" aria-label="hello!">
+        <span aria-hidden="true" class="r1">h</span><span aria-hidden="true" class="r2">e</span><span aria-hidden="true" class="r3">l</span><span aria-hidden="true" class="r4">l</span><span aria-hidden="true" class="r5">o</span><span aria-hidden="true" class="r6">!</span>
+      </h1>
+      <p class="hand lead">I'm Vivian Yang. As an aspiring PM, my experience involves identifying bottlenecks, talking to users, and shipping the fix.</p>
+      <p class="intro">Management Engineering Student @UWaterloo. Prev. at Tenstorrent, Teamworks. Varsity Swimmer.</p>
+      <div class="cta">
+        <a class="btn btn-pri" href="#projects">See my work</a>
+        <a class="btn" href="mailto:vivianwanyang@gmail.com">Say hi</a>
+      </div>
+    </div>
+    <div class="collage">
+      <figure class="polaroid cutout">
+        <span class="tape" style="left:50%;margin-left:-55px;top:-16px;transform:rotate(-3deg)"></span>
+        <img src="images/me-collage.jpg" alt="Vivian making a peace sign in a maroon puffer jacket, with the city skyline behind her" width="840" height="1120">
+        <figcaption class="hand">peace &amp; roadmaps</figcaption>
+      </figure>
+      <img class="sticker fish-idle" src="images/fish.png" alt="Hand-drawn goldfish with legs and red shoes">
+      <img class="stk k1" src="images/stickers/orange-slice.png" alt="" aria-hidden="true" width="400" height="400">
+      <img class="stk k2" src="images/stickers/starfish.png" alt="" aria-hidden="true" width="400" height="400">
+      <img class="stk k3" src="images/stickers/bubbles.png" alt="" aria-hidden="true" width="400" height="400">
+    </div>
+  </div>
+  <div class="wrap">
+    <h2 class="hand sect">the highlights reel</h2>
+    <!-- Highlights link to project pages. Point each href below at its own project (e.g. #inventory) as you add them. -->
+    <ul class="notes">
+      <li class="note n1"><a href="#inventory"><strong>70%</strong><span>less daily receiving time, with an AI app that reads packing slips</span><em>see the project →</em></a></li>
+      <li class="note n2"><a href="#inventory-room"><strong>85%+</strong><span>Toronto office inventory accuracy, up from under 50%, across 900+ parts</span><em>see the project →</em></a></li>
+      <li class="note n3"><a href="#projects"><strong>85%</strong><span>faster order processing by pulling orders straight from email</span><em>see the project →</em></a></li>
+      <li class="note n4"><a href="#dashboard"><strong>3 hrs</strong><span>of manual reporting saved every week with one readiness dashboard</span><em>see the project →</em></a></li>
+    </ul>
+    <h2 class="hand sect">skills</h2>
+    <p class="teams-lead">Across Teamworks (summer 2025) and two Tenstorrent co-op terms (Jan&ndash;Apr and Sept&ndash;Dec 2026), here&rsquo;s what I&rsquo;ve touched:</p>
+    <div class="skills allco ">
+      <div class="card"><h3>Teams &amp; functions</h3><ul class="chips"><li>Inventory</li><li>Logistics &amp; receiving</li><li>Procurement &amp; buying</li><li>Business operations / systems</li><li>IT</li><li>Business process analysis</li><li>Change management</li><li>Program management</li><li>NPI</li><li>Customer orders &amp; support</li></ul></div>
+      <div class="card"><h3>What I do</h3><ul class="chips"><li>Requirements gathering</li><li>User interviews</li><li>Process mapping &amp; SOPs</li><li>Lean / Six Sigma</li><li>Stakeholder management</li><li>Cross-functional collaboration</li><li>KPI tracking</li><li>Process improvement</li><li>Jira automation</li><li>AI workflow &amp; agent design</li></ul></div>
+      <div class="card"><h3>Tools</h3><ul class="chips"><li>Python</li><li>Java</li><li>SQL</li><li>R</li><li>Excel / VBA</li><li>Google Apps Script</li><li>REST APIs</li><li>SAP</li><li>Power BI</li><li>AppSheet</li><li>GitHub</li><li>Jira</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li></ul></div>
+    </div>
+  </div>
+</section>
+</template>
+
+<template id="tpl-work">
+<section class="page">
+  <div class="wrap">
+    <h1 class="page-title" tabindex="-1">work experience</h1>
+    <img class="stk pt p1" src="images/stickers/goggles.png" alt="" aria-hidden="true" width="400" height="400"><img class="stk pt p2" src="images/stickers/bolts.png" alt="" aria-hidden="true" width="400" height="400">
+    <p class="hand sub-hand">three co-ops, one habit: find the manual step, then remove it.</p>
+    <div class="entries">
+      <article class="entry">
+        <span class="tape" style="left:28px;top:-16px;transform:rotate(-6deg)"></span>
+        <header><div><h2>Supply Chain &amp; Program Management Intern</h2><p class="org">Tenstorrent · Toronto, ON</p></div><span class="date">Sept 2026 – Dec 2026</span></header>
+        <div class="with-photo"><div class="blurbs">
+          <p>Shipment receiving at the Toronto office for our NPI build was a manual, hand-entry driven process that ate away at the team's time, so I built a mobile app to relieve this pressure. You snap a photo of the packing slip, an AI API reads it, and the transaction logs itself, which cut daily receiving time by <strong>70%</strong>. I interviewed several teammates, walking through their process flow to map out pain points and improvements. From there, we created bin location tracking, pick list, and shipping label inbound functions for the team's ease and usage.</p>
+          <p>I also wrote the requirements for a dashboard that pulls <strong>3</strong> API sources into one clear-to-build view for a server program team, ending <strong>3 hours a week</strong> of manual report-building. And I teamed up with project managers on two chip programs to design Jira automations that keep task tracking smooth for <strong>15+</strong> people.</p>
+          <p>Separately, I helped count, sort and reorganize the Toronto office's physical inventory using Lean and Six Sigma principles, taking inventory accuracy from under 50% to over <strong>85%</strong> across <strong>900+</strong> parts.</p>
+        </div>
+        <figure class="crew"><span class="tape" style="left:50%;margin-left:-45px;top:-14px;transform:rotate(-3deg)"></span><img src="images/ops-crew.webp" alt="Three Tenstorrent operations team members seen from behind in matching navy jackets that read OPERATIONS" width="1000" height="1333"><figcaption class="hand">the operations crew</figcaption></figure></div>
+      </article>
+      <article class="entry e2">
+        <span class="tape" style="right:28px;top:-16px;transform:rotate(5deg)"></span>
+        <header><div><h2>Supply Chain Systems &amp; Automation Intern</h2><p class="org">Tenstorrent · Toronto, ON</p></div><span class="date">Jan 2026 – Apr 2026</span></header>
+        <div class="with-photo"><div class="blurbs">
+          <p>I reconciled <strong>$45M</strong> in expense purchase orders in SAP, our ERP system, and cleaned out the backlog. Our inventory spend is now much clearer and more accurate, and the team has better, more efficient data to work from.</p>
+          <p>I also dabbled heavily in logistics and procurement, where I ordered <em>everything</em>. I created all the purchase orders and tracked every order. Every team ordering items that aren't for production goes through this process, so I helped people from all teams create purchase requisitions in our ERP, converted them into purchase orders, worked with Finance to get them every detail they needed, and explained why a PO was rejected. I also built the weekly Excel reports and dashboards that showed where purchasing stood.</p>
+          <p>On the systems side, I connected the Extensiv API to our SAP workflows so the team could see third-party warehouse inventory in real time, and automated repetitive tasks with Apps Script, APIs and AI-assisted scripting, saving individuals about <strong>4 hours a week</strong>.</p>
+        </div>
+        <figure class="crew wide"><span class="tape" style="left:50%;margin-left:-45px;top:-14px;transform:rotate(-3deg)"></span><img src="images/supply-chain-team.webp" alt="Collage slide of cardboard shipment photos with a banner reading SUPPLY CHAIN ON TOP, and two teammates posing with stacked boxes" width="1200" height="771"><figcaption class="hand">muscles gained from lifting boxes!</figcaption></figure></div>
+      </article>
+      <article class="entry">
+        <span class="tape" style="left:50%;margin-left:-55px;top:-16px;transform:rotate(2deg)"></span>
+        <header><div><h2>Technical Implementation Intern</h2><p class="org">Teamworks, Inventory Management Division · Stouffville, ON</p></div><span class="date">May 2025 – Aug 2025</span></header>
+        <div class="with-photo"><div class="blurbs">
+          <p>Manual order entry was the slowest part of the job, so I made it my project. I defined the requirements for, and built, an AI workflow that reads order details straight out of emails, improving order processing efficiency by <strong>85%</strong>.</p>
+          <p>Day to day, I kept data moving: Excel VBA and SQL pipelines for athlete and staff data, automated barcode assignment, and order-status tracking across <strong>100+</strong> organizations. Standardizing formatting and fixing macros doubled ticket turnaround speed (<strong>2x</strong>) and let me finish <strong>50+</strong> data files a day.</p>
+        </div>
+        <figure class="crew"><span class="tape" style="left:50%;margin-left:-45px;top:-14px;transform:rotate(-3deg)"></span><img src="images/remote-summer.webp" alt="An iced matcha drink on a window-side desk next to a laptop, overlooking train tracks and a city skyline" width="900" height="1200"><figcaption class="hand">Remote for a summer</figcaption></figure></div>
+      </article>
+    </div>
+
+
+  </div>
+</section>
+</template>
+
+<template id="tpl-projects">
+<section class="page">
+  <div class="wrap">
+    <h1 class="page-title" tabindex="-1">pinned work</h1>
+    <img class="stk pt p1" src="images/stickers/starburst.png" alt="" aria-hidden="true" width="400" height="400"><img class="stk pt p2" src="images/stickers/orange.png" alt="" aria-hidden="true" width="400" height="400">
+    <p class="hand sub-hand">highlights from my co-ops. more landing soon.</p>
+    <div class="projects" data-projects></div>
+  </div>
+</section>
+</template>
+
+<template id="tpl-about">
+<section class="page">
+  <div class="wrap about">
+    <h1 class="page-title" tabindex="-1">about me</h1>
+    <img class="stk pt p1" src="images/stickers/stopwatch.png" alt="" aria-hidden="true" width="400" height="400">
+    <div class="about-grid">
+      <div>
+        <p class="big">I like finding the slow, manual step everyone has quietly accepted, then building the thing that removes it.</p>
+        <p>Across three co-ops in supply chain and operations, that has meant an AI app that reads packing slips, dashboards that replace weekly report-building, and automations that give teams hours back. I'm studying Management Engineering at the University of Waterloo (class of 2028) and I'm headed for product and program management.</p>
+        <p>Swimming taught me pacing, consistency, and that small improvements, split after split, add up. That is more or less product management in a pool.</p>
+        <p>Across my three co-ops I've worked in or with inventory, logistics, procurement, business operations and systems, IT, business process analysis, change management, program management and NPI teams, plus customer orders and support.</p>
+      </div>
+      <aside class="card edu">
+        <img class="seal" src="images/uw-seal.png" alt="University of Waterloo seal" width="250" height="250">
+        <h2 class="hand">education</h2>
+        <p><strong>University of Waterloo</strong><br>Bachelor of Applied Science, Management Engineering (Honours, Co-op), 2028</p>
+        <p>Relevant coursework: Databases and Software Design, Algorithms and Data Structures, Modelling in Operations Research, Probability and Statistics, Managerial Economics</p>
+        <p>Ted Rogers Future Leaders Scholarship ($26,800), 2024<br>UW Athletic Financial Award</p>
+      </aside>
+    </div>
+    <h2 class="hand sect">outside the office</h2>
+    <div class="entries two">
+      <article class="entry mini">
+        <header><div><h3>Product Management Club, University of Waterloo</h3><p class="org">Outreach Director</p></div><span class="date">Sept – Dec 2025</span></header>
+        <p>I ran outreach for our student product management conference, reaching <strong>50+</strong> companies and PM professionals to line up sponsors, guest speakers and hackathon judges.</p>
+        <figure class="crew logo"><span class="tape" style="left:50%;margin-left:-45px;top:-14px;transform:rotate(-3deg)"></span><img src="images/uwpm-logo.png" alt="UW Product Management Club logo: the letters UWPM in white on a coral background beside two overlapping hexagons" width="200" height="200"><figcaption class="hand">UW Product Management Club</figcaption></figure>
+      </article>
+      <article class="entry mini e2">
+        <header><div><h3>Varsity Swimmer, University of Waterloo</h3><p class="org">Athlete</p></div><span class="date">Sept 2024 – Present</span></header>
+        <p>National-level swimmer and UW Athletic Financial Award recipient. I train 20+ hours a week in the pool, with a full co-op course load on top.</p>
+        <figure class="crew team"><span class="tape" style="left:50%;margin-left:-45px;top:-14px;transform:rotate(-3deg)"></span><img src="images/swim-team.webp" alt="Six University of Waterloo swimmers in gold and black team shirts posing together on the pool deck" width="1000" height="562"><figcaption class="hand">Divisionals 2026 <span class="heart" aria-label="heart">♥</span></figcaption></figure>
+      </article>
+    </div>
+    <div class="contact">
+      <h2 class="hand">say hi</h2>
+      <p>Want to talk product, operations, or swim sets? I'd love to hear from you.</p>
+      <div class="cta"><a class="btn btn-pri" href="mailto:vivianwanyang@gmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/vivian-yyang1" rel="noopener">LinkedIn</a></div>
+    </div>
+  </div>
+</section>
+</template>
+
+
+<template id="tpl-dashboard">
+<section class="page case">
+  <div class="wrap">
+    <a class="back" href="#projects">&larr; all projects</a>
+    <h1 class="page-title" tabindex="-1">NPI clear to build dashboard</h1>
+    <img class="stk pt p1" src="images/stickers/stopwatch.png" alt="" aria-hidden="true" width="400" height="400"><img class="stk pt p2" src="images/stickers/bolts.png" alt="" aria-hidden="true" width="400" height="400">
+    <p class="hand sub-hand">one dashboard for build readiness, instead of three spreadsheets rebuilt by hand</p>
+    <ul class="facts">
+      <li><b>My role</b>Sole developer, then owner and meeting lead once it was live</li>
+      <li><b>The product</b>A supply-chain planning tool for hardware system builds</li>
+      <li><b>Worked with</b>The meeting owners, buyers and planners in the build-readiness meetings, and suppliers sending ETA updates</li>
+      <li><b>Built with</b>Google Apps Script, Google Sheets, a web dashboard, REST/OAuth and Node.js tests</li>
+    </ul>
+    <p class="big">A planning tool I built in Google Apps Script. It pulls ERP purchase orders, 3PL warehouse inventory and build plans into one place, works out which parts are short for each build milestone, and tells you when replacement POs must be placed.</p>
+
+    <h2 class="hand sect">the problem</h2>
+    <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-5deg)"></span>
+      <p>Our team was building a run of server systems. Before every build-readiness ("clear to build") meeting, someone rebuilt three spreadsheets by hand: meeting notes, a clear-to-build grid and a shortage list. The work looked like this:</p>
+      <ul>
+        <li><strong>Finding the right PO lines.</strong> The ERP export had about <strong>7,600</strong> open-PO lines, and the only tool for finding the correct line for each part number was spreadsheet formulas and filters.</li>
+        <li><strong>Checking stock at three sites</strong> (the office, a contract manufacturer and a 3PL warehouse) by manually exporting a report from each one.</li>
+        <li><strong>Matching supplier promise dates</strong> against the build plan, also by hand.</li>
+      </ul>
+      <p>It took a lot of time, effort and manual reconciliation every time, and it was easy to get wrong.</p>
+    </article>
+
+    <h2 class="hand sect">what I built</h2>
+    <ol class="journey">
+      <li class="phase">
+        <span class="badge b1">01</span>
+        <article class="entry e2"><span class="tape" style="right:28px;top:-16px;transform:rotate(5deg)"></span>
+          <span class="stage-tag">Pull it together</span>
+          <h3>One refresh, six sources</h3>
+          <p>A single refresh reads the ERP open-PO export, the 3PL warehouse management API (OAuth, scheduled pulls), the office and contract-manufacturer inventory workbooks, the build-tracker lots, and the BOM, purchasing lead times and build plan.</p>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b2">02</span>
+        <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-4deg)"></span>
+          <span class="stage-tag">Work out the answer</span>
+          <h3>A supply engine that says what's short, and when to act</h3>
+          <p>For each part, supply is on hand plus open POs plus manual deliveries plus in-process lots plus approved alternates. From that the engine produces:</p>
+          <ul>
+            <li>a <strong>weekly clear-to-build grid</strong>: how many systems can be built each week, and which part is the one limiting the build,</li>
+            <li><strong>shortages by milestone</strong> (5, 16 and 30 systems) and a "PO needed by" date: the first short date minus lead time and a buffer,</li>
+            <li><strong>SAP stock reconciliation</strong>: it compares the SAP inventory stock report against the stock that the contract manufacturers and the warehouse report at each site, and flags differences in the counts so we can investigate what's actually true and stay on track for the build plan,</li>
+            <li><strong>receipt detection</strong>: it compares inventory snapshots and matches stock arrivals to POs, so a delivered PO stops being counted twice.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b3">03</span>
+        <article class="entry e2"><span class="tape" style="right:28px;top:-16px;transform:rotate(6deg)"></span>
+          <span class="stage-tag">Run the meeting</span>
+          <h3>Edit live in the meeting, with guard rails</h3>
+          <ul>
+            <li>An auto-generated <strong>Meeting Notes</strong> tab where people only edit the blue columns: ETA override, on-hand override, action and notes.</li>
+            <li>A small parser turns free text like "36 on 12/23; 500 on 12/30 PO ..." into dated supply. Bad input shows up in orange instead of failing silently.</li>
+            <li>Calculated columns are protected, so nobody can break the formulas mid-meeting.</li>
+            <li><strong>One-click snapshots</strong>: each meeting is archived to a history workbook and to JSON, so any past meeting can be reopened read-only and compared with what changed since.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b4">04</span>
+        <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-3deg)"></span>
+          <span class="stage-tag">See it anywhere</span>
+          <h3>A web dashboard on top</h3>
+          <p>Overview, build timeline, clear-to-build grid, shortages, part list, deliveries and a part detail dialog. A data-freshness strip and alerts show when a pull has failed, and there is a dark mode and a mobile layout. The tool also counts warehouse on-hand stock with allocated and on-hold quantities beside it, and shows stock that is moving between sites, so planners can see it isn't lost.</p>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b5">05</span>
+        <article class="entry e2"><span class="tape" style="right:28px;top:-16px;transform:rotate(5deg)"></span>
+          <span class="stage-tag">Own it &amp; run it</span>
+          <h3>Building it was half the job. Keeping it current was the other half.</h3>
+          <p>Once it was built, I had full ownership of the dashboard. I ran the build-readiness meeting <strong>every two days</strong>, collecting manual updates from suppliers on ETAs and manual stock entries, and put them into the tool so everyone had the most up-to-date information on each part. That kept us ready, and on time, for the build plan.</p>
+          <p>In a sense, this was program management in practice: owning the meeting cadence, chasing the updates and keeping the build plan on track.</p>
+        </article>
+      </li>
+    </ol>
+
+    <h2 class="hand sect">how it fits together</h2>
+    <figure class="shot wide"><a href="images/dash-architecture.webp" target="_blank" rel="noopener"><img src="images/dash-architecture.webp" alt="Diagram: six data sources feed a Google Apps Script refresh engine (supply model, weekly clear-to-build grid, shortages and PO-needed-by, receipt detection), which produces the meeting notes tab, CTB and shortages tabs, the web dashboard and meeting snapshots" width="1500" height="786"></a><figcaption class="hand">six sources into the engine, out to the meeting views</figcaption></figure>
+
+    <h2 class="hand sect">engineering choices &amp; why</h2>
+    <dl class="decisions">
+      <div><dt>A pure calculation core, separate from Google's APIs</dt><dd>The supply and clear-to-build logic runs and is tested in Node.js, so I could iterate locally without a deploy cycle.</dd></div>
+      <div><dt>Replay testing on real data</dt><dd>I ran the full refresh against copies of production data before shipping each change. It caught real bugs, including double-counted deliveries and a hidden column in the UI.</dd></div>
+      <div><dt>Tolerant of messy inputs</dt><dd>Columns are found by header name, not position, each data source's settings live in the sheet, and every override is validated.</dd></div>
+      <div><dt>Secrets kept out of code and sheets</dt><dd>API credentials live only in Script Properties.</dd></div>
+    </dl>
+
+    <h2 class="hand sect">what shipped</h2>
+    <div class="gallery two">
+      <figure class="shot g1"><a href="images/dash-overview.webp" target="_blank" rel="noopener"><img src="images/dash-overview.webp" alt="Overview screen: build-readiness tiles, a clear-to-build versus plan chart, the parts limiting the build, and a data sources table" width="1500" height="1219"></a><figcaption class="hand">overview: readiness at a glance</figcaption></figure>
+      <figure class="shot g2"><a href="images/dash-meeting-notes.webp" target="_blank" rel="noopener"><img src="images/dash-meeting-notes.webp" alt="Meeting notes screen: one row per tracked part, colour-coded by coverage, with editable ETA, on-hand, action and note columns" width="1500" height="1219"></a><figcaption class="hand">one row per part to discuss</figcaption></figure>
+      <figure class="shot g3"><a href="images/dash-ctb-grid.webp" target="_blank" rel="noopener"><img src="images/dash-ctb-grid.webp" alt="Weekly clear-to-build grid filtered to short parts, with red cells where a part blocks the build" width="1500" height="938"></a><figcaption class="hand">the weekly clear-to-build grid</figcaption></figure>
+      <figure class="shot g4"><a href="images/dash-shortages.webp" target="_blank" rel="noopener"><img src="images/dash-shortages.webp" alt="Shortages table listing parts whose weekly balance goes negative, earliest first, with the first short week and when a PO is needed by" width="1500" height="1219"></a><figcaption class="hand">shortages, earliest first</figcaption></figure>
+      <figure class="shot g1"><a href="images/dash-timeline.webp" target="_blank" rel="noopener"><img src="images/dash-timeline.webp" alt="Timeline view showing build lots by phase, PO deliveries on their dates, and systems clear to build each week" width="1500" height="1219"></a><figcaption class="hand">every part on one timeline</figcaption></figure>
+      <figure class="shot g2"><a href="images/dash-deliveries.webp" target="_blank" rel="noopener"><img src="images/dash-deliveries.webp" alt="Deliveries screen listing receipts detected between refreshes and matched to POs, with early and late flags" width="1500" height="1219"></a><figcaption class="hand">receipts detected, matched to POs</figcaption></figure>
+      <figure class="shot g3"><a href="images/dash-part-detail.webp" target="_blank" rel="noopener"><img src="images/dash-part-detail.webp" alt="Part detail dialog with need, on-hand by site, incoming supply, manual deliveries, alternate parts and notes" width="1500" height="1219"></a><figcaption class="hand">click a part to fix its numbers</figcaption></figure>
+      <figure class="shot g4"><a href="images/dash-ctb-dark.webp" target="_blank" rel="noopener"><img src="images/dash-ctb-dark.webp" alt="The clear-to-build grid in dark mode" width="1500" height="938"></a><figcaption class="hand">dark mode, because why not</figcaption></figure>
+      <figure class="shot g5"><a href="images/dash-mobile.webp" target="_blank" rel="noopener"><img src="images/dash-mobile.webp" alt="Phone layout of the meeting notes page" width="700" height="1515"></a><figcaption class="hand">checking status from my phone</figcaption></figure>
+    </div>
+    <p class="fine">Screens shown with anonymized sample data. Part numbers, POs, suppliers, people, sites and notes have been replaced.</p>
+
+    <h2 class="hand sect">by the numbers</h2>
+    <ul class="outcomes">
+      <li><b>3 sheets &rarr; 0</b><span>the three spreadsheets that were prepared by hand before every meeting are now generated</span></li>
+      <li><b>6 sources</b><span>ERP, 3PL warehouse, two stock workbooks, build lots, and the BOM and build plan, in one refresh</span></li>
+      <li><b>~4,100 lines</b><span>across 5 source files, with 4 test suites (25 tests)</span></li>
+      <li><b>35 iterations</b><span>over about 4 weeks, extended weekly as the meeting raised new needs</span></li>
+    </ul>
+
+    <h2 class="hand sect">what I&rsquo;d do next</h2>
+    <article class="entry e2"><span class="tape" style="right:28px;top:-16px;transform:rotate(4deg)"></span>
+      <p>The improvement I most wanted to make was connecting the dashboard <strong>directly to Snowflake</strong>. That would have automated the manual uploads of the PO and SAP inventory reports into the dashboard, which are still manual steps today.</p>
+      <p>The blocker was <strong>IT security controls</strong>. Getting there would probably have required the dashboard to be hosted on its own internal infrastructure.</p>
+    </article>
+
+    <div class="card role">
+      <h2 class="hand">how I worked</h2>
+      <p>I was the sole developer, a user of the tool and, once it was live, its owner. I gathered requirements from the meeting owners and buyers, and worked closely with the project manager who worked most on this build, getting his feedback as a user on the layout, functionality, views and many other parts of the dashboard. I designed the data model and the supply logic, built the sheet outputs and the web UI, kept extending it as the meeting asked for more, and ran the meetings every two days to keep the data current.</p>
+      <ul class="chips"><li>Requirements gathering</li><li>Data modeling</li><li>Stakeholder management</li><li>Process improvement</li><li>Supply chain planning</li><li>Program management</li><li>Google Apps Script</li><li>REST / OAuth APIs</li><li>Node.js testing</li><li>Dashboards</li></ul>
+    </div>
+    <p class="cta"><a class="btn" href="#projects">&larr; All projects</a><a class="btn btn-pri" href="mailto:vivianwanyang@gmail.com">Talk to me about it</a></p>
+  </div>
+</section>
+</template>
+
+<template id="tpl-inventory-room">
+<section class="page case">
+  <div class="wrap">
+    <a class="back" href="#projects">&larr; all projects</a>
+    <h1 class="page-title" tabindex="-1">Toronto Inventory Overhaul</h1>
+    <img class="stk pt p1" src="images/stickers/color-chips.png" alt="" aria-hidden="true" width="400" height="400"><img class="stk pt p2" src="images/stickers/starburst.png" alt="" aria-hidden="true" width="400" height="400">
+    <p class="hand sub-hand">from boxes piled everywhere to a room you can actually walk through</p>
+    <ul class="facts">
+      <li><b>My role</b>Hands-on lead on the clean-up and the new system, with my manager and the inventory and logistics teams</li>
+      <li><b>Scope</b>The whole Toronto office inventory: three rooms, 900+ different parts</li>
+      <li><b>Approach</b>Lean and Six Sigma principles, a written SOP, and a visual bin and label system</li>
+      <li><b>Result</b>Inventory accuracy from under 50% to over 85%, as stated by my manager</li>
+    </ul>
+    <p class="big">I helped physically count, sort, clean and organize the whole Toronto office inventory, then set up the binning, labelling and tracking system and the SOP that keep it that way.</p>
+
+    <h2 class="hand sect">the problem</h2>
+    <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-5deg)"></span>
+      <p>Before I got back to the office, in-office inventory was a mess. Parts were constantly lost. In the main room you could barely walk through, with boxes piled up everywhere and nothing neatly placed.</p>
+      <p>That mattered more than usual. The office was running <strong>NPI server builds</strong> where every needed part had to be tracked. And because we agreed to give contract manufacturers more parts for their builds, those parts also came through the office and had to be tracked and kept safe until they shipped out.</p>
+    </article>
+
+    <h2 class="hand sect">what I did</h2>
+    <ol class="journey">
+      <li class="phase">
+        <span class="badge b1">01</span>
+        <article class="entry e2"><span class="tape" style="right:28px;top:-16px;transform:rotate(5deg)"></span>
+          <span class="stage-tag">Get a true count</span>
+          <h3>Count, sort, clean</h3>
+          <p>I helped physically count, sort and clean the entire inventory room and system, which spanned <strong>three separate rooms</strong>, applying Lean and Six Sigma ideas to every part: does it belong here, can it be found at a glance, and is the count right.</p>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b2">02</span>
+        <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-4deg)"></span>
+          <span class="stage-tag">Make it visual</span>
+          <h3>Bins, labels and a naming system</h3>
+          <ul>
+            <li>We got rid of most of the boxes and moved parts into <strong>clear bins labelled with the part number</strong>, so you can see what each part is and what it looks like right away.</li>
+            <li>I helped set up the label system, the binning process, and how inventory is organized.</li>
+            <li>I contributed to choosing the shelves, bins and racks we ordered, including <strong>reel racks</strong> so reels stop living in their boxes all over the place.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b3">03</span>
+        <article class="entry e2"><span class="tape" style="right:28px;top:-16px;transform:rotate(6deg)"></span>
+          <span class="stage-tag">Make it findable</span>
+          <h3>A catalogue-library layout</h3>
+          <p>In the room where we keep a lot of one-off parts, I organized the stock like a library catalogue. Each shelf, or set of shelves, holds only part numbers that start with the same first two digits (for example the 10-series), so you know where to look before you even start.</p>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b4">04</span>
+        <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-3deg)"></span>
+          <span class="stage-tag">Make it stick</span>
+          <h3>An SOP, and the bottlenecks behind it</h3>
+          <p>I wrote an SOP and helped refine the process a great deal. I worked closely with inventory and logistics / receiving to find bottlenecks and pain points, and the improved process is still being rolled out today. One bottleneck we found is why I built the <a href="#inventory">receiving app</a>. The binning, naming and tracking system came out of the same conversations.</p>
+        </article>
+      </li>
+    </ol>
+
+    <h2 class="hand sect">after photos</h2>
+    <div class="gallery two">
+      <figure class="shot g1"><a href="images/inv-room-bins.webp" target="_blank" rel="noopener"><img src="images/inv-room-bins.webp" alt="Metal shelving with parts in clear labelled bins; part numbers are blurred" width="1100" height="1467"></a><figcaption class="hand">clear bins, labelled so you can see what's inside</figcaption></figure>
+      <figure class="shot g2"><a href="images/inv-room-reels.webp" target="_blank" rel="noopener"><img src="images/inv-room-reels.webp" alt="Two rolling wire racks holding reels in anti-static bags, sorted in order" width="1030" height="1000"></a><figcaption class="hand">reel racks, because reels deserve their own home</figcaption></figure>
+    </div>
+    <p class="fine">Photos are from the office; part numbers, labels and company markings are blurred.</p>
+
+    <h2 class="hand sect">by the numbers</h2>
+    <ul class="outcomes">
+      <li><b>&lt;50% &rarr; 85%+</b><span>Toronto office inventory accuracy, as stated by my manager</span></li>
+      <li><b>900+</b><span>different parts brought under the new system</span></li>
+      <li><b>3 rooms</b><span>counted, cleaned and organized</span></li>
+      <li><b>1 SOP</b><span>written and refined, still being rolled out today</span></li>
+    </ul>
+
+    <h2 class="hand sect">who I worked with</h2>
+    <p>This past term I worked in or with a lot of teams, and this project touched most of them:</p>
+    <ul class="chips teams"><li>Inventory</li><li>Logistics &amp; receiving</li><li>Procurement</li><li>Business operations / systems</li><li>IT</li><li>Business process analysis</li><li>Change management</li><li>Program management</li><li>NPI</li></ul>
+
+    <div class="card role">
+      <h2 class="hand">how I worked</h2>
+      <p>I started on the floor, counting and cleaning, then worked with inventory and logistics to find where the process was breaking down. The system we put in place covers the labels, the bins, the racks and the written SOP, and the app came out of the same work.</p>
+      <ul class="chips"><li>Lean &amp; Six Sigma</li><li>SOP writing</li><li>Process improvement</li><li>Inventory accuracy</li><li>Stakeholder collaboration</li><li>NPI support</li></ul>
+    </div>
+    <p class="cta"><a class="btn" href="#projects">&larr; All projects</a><a class="btn btn-pri" href="mailto:vivianwanyang@gmail.com">Talk to me about it</a></p>
+  </div>
+</section>
+</template>
+
+<template id="tpl-ops-agent">
+<section class="page case">
+  <div class="wrap">
+    <a class="back" href="#projects">&larr; all projects</a>
+    <h1 class="page-title" tabindex="-1">ai ops ticket agent</h1>
+    <img class="stk pt p1" src="images/stickers/bolts.png" alt="" aria-hidden="true" width="400" height="400"><img class="stk pt p2" src="images/stickers/stopwatch.png" alt="" aria-hidden="true" width="400" height="400">
+    <p class="hand sub-hand">from scattered action items to routed, de-duplicated Jira tickets, with a human saying yes first</p>
+    <ul class="facts">
+      <li><b>My role</b>Designer, builder and rollout owner</li>
+      <li><b>When</b>Oct&ndash;Dec 2026, Supply Chain / Business Systems at Tenstorrent</li>
+      <li><b>Worked with</b>The PMs who live in the Jira project, Epic owners, and my manager</li>
+      <li><b>Built with</b>Claude (a skill plus Atlassian, Gmail, Slack and Google Drive connectors) and a small Python toolkit</li>
+    </ul>
+    <p class="big">A Claude skill that reads meeting summaries, email, Slack and shared trackers, finds the real action items, routes each one to the right Epic, checks Jira for duplicates, and creates the ticket only after a person says &ldquo;yes&rdquo;.</p>
+
+    <h2 class="hand sect">the problem</h2>
+    <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-5deg)"></span>
+      <p>The Operations team tracks its work in a Jira project with roughly <strong>45 Epics</strong>. The action items behind that work were scattered across Zoom meeting summaries, email, Slack, spreadsheet trackers and weekly exec decks.</p>
+      <p>Copying them into Jira by hand was slow and inconsistent. Tickets landed under the wrong Epic or not at all, got duplicated, or had no owner or due date, and the PMs spent hours each week re-keying the same information.</p>
+    </article>
+
+    <h2 class="hand sect">what I built</h2>
+    <ol class="journey">
+      <li class="phase">
+        <span class="badge b1">01</span>
+        <article class="entry e2"><span class="tape" style="right:28px;top:-16px;transform:rotate(5deg)"></span>
+          <span class="stage-tag">Start small</span>
+          <h3>Single-ticket intake</h3>
+          <p>Turns a typed or dictated request into a well-formed ticket: summary, description, owner, priority and due date. It asks only for what is missing, checks open tickets for duplicates, and creates nothing until the user confirms.</p>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b2">02</span>
+        <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-4deg)"></span>
+          <span class="stage-tag">Get the routing right</span>
+          <h3>An Epic routing engine</h3>
+          <p>A routing catalog for every active Epic (scope, include and exclude terms, examples), generated from Jira and sharpened with hand-written hints.</p>
+          <ul>
+            <li>Only <strong>high-confidence</strong> matches go straight to an Epic. Anything uncertain goes to a &ldquo;Parking Lot&rdquo; Epic with a suggested home.</li>
+            <li>Team tags restrict routing to that team&rsquo;s Epics.</li>
+            <li>A related-ticket rule uses an existing ticket&rsquo;s Epic as routing evidence.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b3">03</span>
+        <article class="entry e2"><span class="tape" style="right:28px;top:-16px;transform:rotate(6deg)"></span>
+          <span class="stage-tag">Scale it up</span>
+          <h3>Sweep mode and meeting-notes ingestion</h3>
+          <ul>
+            <li>One prompt (&ldquo;sweep my action items&rdquo;) reads Zoom summaries, the meeting-minutes agent&rsquo;s emails, the inbox and Slack, pulls out the real action items, drops anything outside Ops scope and merges duplicates across sources.</li>
+            <li>It recognizes structured meeting-minutes emails (owner and due date per item) and can file a whole meeting&rsquo;s action items with a single approval.</li>
+            <li>The result is a compact review table grouped by Epic, with source links and flags. Users edit, move, drop or approve items in plain language.</li>
+          </ul>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b4">04</span>
+        <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-3deg)"></span>
+          <span class="stage-tag">Keep it honest</span>
+          <h3>One-way tracker sync, and upkeep scripts</h3>
+          <ul>
+            <li>Supplier action-tracker spreadsheets sync into Jira: new comments, status, assignee and a synced description block, with new rows drafted for approval. Those sheets are shared with external suppliers, so the sync <strong>never writes back</strong> to them.</li>
+            <li>A Python script regenerates the Epic catalog from live Jira data and flags closed or undescribed Epics. Others handle packaging, test-case generation and pilot metrics.</li>
+          </ul>
+        </article>
+      </li>
+    </ol>
+
+    <h2 class="hand sect">how it fits together</h2>
+    <figure class="shot wide"><a href="images/ops-architecture.webp" target="_blank" rel="noopener"><img src="images/ops-architecture.webp" alt="Diagram: meeting summaries, email and Slack, trackers and files, and typed requests feed Claude with the ops-jira-ticket skill, which extracts action items, routes them to an Epic, checks for duplicates and shows a review table; a human approves before tickets are created in the Jira OPS project; a Python toolkit keeps the Epic catalog current" width="2000" height="1070"></a><figcaption class="hand">four kinds of input, one skill, a human check, then Jira</figcaption></figure>
+    <figure class="shot wide"><a href="images/ops-flow.webp" target="_blank" rel="noopener"><img src="images/ops-flow.webp" alt="Six-step flow: gather sources, extract real work, pick the Epic, check Jira for duplicates, review in a compact table, create the ticket on yes. Guardrails: never invents owners or due dates, uncertain items go to the Parking Lot, never edits existing tickets" width="2000" height="784"></a><figcaption class="hand">from one prompt to a ticket, six steps</figcaption></figure>
+
+    <h2 class="hand sect">the review step</h2>
+    <p class="big">Nothing reaches Jira until the user says yes. The first review output was dense and hard to scan, so after pilot feedback I redesigned it into one short table per Epic, with every item linked to its source and any issues collected under Flags.</p>
+    <figure class="shot wide"><a href="images/ops-review.webp" target="_blank" rel="noopener"><img src="images/ops-review.webp" alt="Mock-up of the review step: one short table per Epic listing action, owner, due date and source link, a Parking Lot table with a suggested Epic, and a Flags list; the user replies with numbers to draft or with changes" width="2000" height="1115"></a><figcaption class="hand">the review table (mock-up, placeholder data)</figcaption></figure>
+
+    <h2 class="hand sect">decisions &amp; why</h2>
+    <dl class="decisions">
+      <div><dt>Claude, not Glean</dt><dd>I built a prototype Glean workflow agent and tested it. It couldn&rsquo;t read key docs, didn&rsquo;t return Jira tickets in search, and had no ticket-creation action. I chose Claude because the PMs already had seats, its connectors could read and write the systems we needed, and the skill had already passed dry runs.</dd></div>
+      <div><dt>Human in the loop by design</dt><dd>Nothing is created without an explicit &ldquo;yes&rdquo;. The one exception is the tracker sync, where only low-risk updates to already-linked tickets apply automatically.</dd></div>
+      <div><dt>Jira as the single source of truth</dt><dd>Automations flow into Jira and never back out to externally shared files.</dd></div>
+      <div><dt>Uncertain means Parking Lot</dt><dd>A wrong Epic costs more trust than a slower one, so low-confidence items are parked with a suggested home. The skill never invents owners or due dates.</dd></div>
+    </dl>
+    <h3 class="hand sect2">reliability fixes from testing</h3>
+    <ul class="bullets">
+      <li>Switched spreadsheet reads to CSV export after finding the standard read returned only 36 of 61 rows.</li>
+      <li>Added a guard that stops the skill when the Epic catalog is empty, after an expired API token silently produced an empty catalog and sent every item to the Parking Lot.</li>
+      <li>Redesigned the dense review output into compact per-Epic tables.</li>
+    </ul>
+    <figure class="shot wide"><a href="images/ops-sync.webp" target="_blank" rel="noopener"><img src="images/ops-sync.webp" alt="One-way tracker sync: supplier action trackers in Google Sheets are read-only; Claude, scheduled three times a day, updates linked rows and drafts new rows for approval; Jira OPS is the single source of truth; no write-back to sheets" width="2000" height="700"></a><figcaption class="hand">one-way sync: sheets feed Jira, never the reverse</figcaption></figure>
+
+    <h2 class="hand sect">results</h2>
+    <ul class="outcomes">
+      <li><b>12/15 &rarr; 9/9</b><span>correct Epic in dry runs, with 0 wrong Epics in the first run (the other 3 went safely to the Parking Lot), then 9/9 after tuning the hints</span></li>
+      <li><b>13 of 20</b><span>suggestions routed straight to the right Epic in a live 3-day sweep across Zoom, email and Slack, with duplicates correctly flagged</span></li>
+      <li><b>61/61</b><span>tracker rows read after switching to CSV export, versus 36/61 with the standard read</span></li>
+      <li><b>End to end</b><span>sweep, review, edit, approve and a created ticket, verified</span></li>
+    </ul>
+    <figure class="shot wide"><a href="images/ops-results.webp" target="_blank" rel="noopener"><img src="images/ops-results.webp" alt="Pilot results: 12/15 correct in dry run 1, 9/9 in dry run 2, 13/20 routed straight to the right Epic in a live sweep, 61/61 tracker rows read after switching to CSV export" width="2000" height="827"></a><figcaption class="hand">internal pilot figures</figcaption></figure>
+    <h3 class="hand sect2">rollout</h3>
+    <ul class="bullets">
+      <li>Gathered routing context from Epic owners and kept the catalog in step with Jira changes: Epics renamed, closed and split, plus an issue-type rename.</li>
+      <li>Ran a live demo for the PMs and my manager, wrote a one-page PM Quickstart, and shared the skill as a package with no personal credentials inside.</li>
+      <li>Designed a twice-daily scheduled sweep with a Slack notification for a program manager&rsquo;s pilot.</li>
+    </ul>
+
+    <h2 class="hand sect">what&rsquo;s next</h2>
+    <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-4deg)"></span>
+      <p>I&rsquo;m automating the weekly exec &ldquo;Critical Supply Chain Action List&rdquo; deck from Jira, with tickets labelled <code>top-issue</code> driving the tracker tables. I mapped the deck columns to Jira fields and found the data gaps to close first: real assignees, an R/Y/G status field, and next steps captured as comments.</p>
+    </article>
+
+    <div class="card role">
+      <h2 class="hand">how I worked</h2>
+      <p>I started with the PMs&rsquo; real pain, built the smallest useful version, tested it in dry runs against real items, and kept tuning it as owners told me where routing went wrong. Then I evaluated alternatives honestly, taught the team to use it, and protected externally shared data throughout.</p>
+      <ul class="chips"><li>AI agent &amp; workflow design</li><li>Skill &amp; prompt engineering</li><li>Jira data modeling</li><li>Process automation</li><li>Python &amp; REST APIs</li><li>Build vs. buy</li><li>Stakeholder interviews</li><li>Change management &amp; training</li><li>Data governance</li></ul>
+    </div>
+    <p class="fine">Illustrative diagrams and mock-ups use placeholder data. No supplier pricing, dollar figures or internal ticket contents are shown.</p>
+    <p class="cta"><a class="btn" href="#projects">&larr; All projects</a><a class="btn btn-pri" href="mailto:vivianwanyang@gmail.com">Talk to me about it</a></p>
+  </div>
+</section>
+</template>
+
+<template id="tpl-inventory">
+<section class="page case">
+  <div class="wrap">
+    <a class="back" href="#projects">&larr; all projects</a>
+    <h1 class="page-title" tabindex="-1">office inventory management app</h1>
+    <img class="stk pt p1" src="images/stickers/color-chips.png" alt="" aria-hidden="true" width="400" height="400"><img class="stk pt p2" src="images/stickers/starfish.png" alt="" aria-hidden="true" width="400" height="400">
+    <p class="hand sub-hand">from a messy spreadsheet to a deployed internal app, run like a product</p>
+    <ul class="facts">
+      <li><b>My role</b>Product owner &amp; builder (I work in Supply Chain, not software engineering)</li>
+      <li><b>The product</b>A mobile-friendly app for a hardware company's office lab stock</li>
+      <li><b>Worked with</b>The people who use the stock, IT, the data team, and a teammate who maintains it</li>
+      <li><b>Built with</b>Node.js, PostgreSQL, Snowflake, Docker, GitHub/GitLab, an AI vision model, and an AI coding assistant</li>
+    </ul>
+    <p class="big">I found a real operational problem, worked out what to build and in what order, proved it with a quick prototype, then deployed it with IT on its own VM, where it is now available for internal use, and handed it over. This page is the product story, not just the tech.</p>
+
+    <h2 class="hand sect">the product journey</h2>
+    <ol class="journey">
+      <li class="phase">
+        <span class="badge b1">01</span>
+        <article class="entry"><span class="tape" style="left:28px;top:-16px;transform:rotate(-5deg)"></span>
+          <span class="stage-tag">Discover</span>
+          <h3>Start with the problem, not the app</h3>
+          <p>Office and lab stock (cables, boards, power supplies, small components) was tracked by hand in a spreadsheet. I watched how it really worked and found four pains:</p>
+          <ul>
+            <li>Receiving meant retyping packing slips and shipping labels.</li>
+            <li>Taking parts out meant editing rows by hand, often late or not at all.</li>
+            <li>Nobody could reliably answer "how many do we have, where are they, and who took the last ones?"</li>
+            <li>The monthly physical inventory report was assembled by hand.</li>
+          </ul>
+          <p>I interviewed <strong>10+</strong> teammates and ran process walk-throughs to see where the time actually went.</p>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b2">02</span>
+        <article class="entry e2"><span class="tape" style="right:28px;top:-16px;transform:rotate(5deg)"></span>
+          <span class="stage-tag">Define &amp; prioritize</span>
+          <h3>Turn pain into jobs, then rank them</h3>
+          <p>I reframed the complaints as jobs the product had to do, and prioritized features against them:</p>
+          <ul>
+            <li><strong>Find stock fast</strong>, by part number, description, location or PO, or by photographing a label.</li>
+            <li><strong>Receive without retyping</strong>, straight from a photo of the packing slip or shipping label.</li>
+            <li><strong>Take parts out with a record</strong>, so removals are logged against a ticket.</li>
+            <li><strong>Trust the numbers</strong>, so every change shows who, when, why, the PO and the ticket.</li>
+            <li><strong>Report in one click</strong>, in the layout people already use.</li>
+          </ul>
+          <p>Features came from what the walk-throughs showed mattered most. Pick-list upload, which returns exact item locations, was added from that feedback to simplify outbound transactions.</p>
+          <p><strong>How I'd measure it:</strong> receiving time per shipment, effort to produce the monthly report, adoption (users, rooms, active part numbers), and whether every stock change can be traced.</p>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b3">03</span>
+        <article class="entry"><span class="tape" style="left:50%;margin-left:-55px;top:-16px;transform:rotate(2deg)"></span>
+          <span class="stage-tag">Prototype &amp; validate</span>
+          <h3>Prove it cheaply before engineering it</h3>
+          <p>I built the first version with Google Sheets as the database and a Google Apps Script web app. It was quick to build, so I could put real workflows in front of real users, learn what was wrong, and fix it, before committing to anything heavier. I tested every workflow against real-world documents.</p>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b4">04</span>
+        <article class="entry e2"><span class="tape" style="left:28px;top:-16px;transform:rotate(-4deg)"></span>
+          <span class="stage-tag">Decide to scale</span>
+          <h3>Rebuild only once the workflows were proven</h3>
+          <p>The prototype had shown the product was worth keeping, so I rebuilt it as a standalone service that could grow, be secured properly and be supported by IT. Stack: Node.js (Express), PostgreSQL and Docker Compose, with an AI vision model for reading documents and an OCR fallback when the AI isn't available.</p>
+          <p>Key product decisions along the way are listed below.</p>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b5">05</span>
+        <article class="entry"><span class="tape" style="right:28px;top:-16px;transform:rotate(6deg)"></span>
+          <span class="stage-tag">Deliver with stakeholders</span>
+          <h3>Make it something the company could actually run</h3>
+          <div class="who">
+            <div><b>The people using the stock</b><span>Requirements, walk-throughs, and testing on real documents.</span></div>
+            <div><b>IT</b><span>Hosting and security requirements. It now runs behind the company's single sign-on and HTTPS proxy on an IT-managed VM.</span></div>
+            <div><b>Data team</b><span>Warehouse access, and a regular push of the app's inventory report from PostgreSQL to Snowflake, where our supply chain data across all plants and storage locations lives.</span></div>
+            <div><b>Quality</b><span>An automated test suite (API, parsers, Excel export) runs in a CI pipeline on every push. Configuration is through environment variables, and secrets never live in code.</span></div>
+          </div>
+        </article>
+      </li>
+      <li class="phase">
+        <span class="badge b6">06</span>
+        <article class="entry e2"><span class="tape" style="left:28px;top:-16px;transform:rotate(-6deg)"></span>
+          <span class="stage-tag">Hand over &amp; operate</span>
+          <h3>A product that outlives my internship</h3>
+          <p>I wrote the maintenance documentation and a support plan for the teammate who will own it, so the app doesn't depend on me. Handover was part of the plan from the start, not an afterthought.</p>
+        </article>
+      </li>
+    </ol>
+
+    <h2 class="hand sect">product decisions &amp; why</h2>
+    <dl class="decisions">
+      <div><dt>Stock is calculated from a ledger and never edited directly</dt><dd>Every number can be traced to a person, date, PO and ticket, so nobody has to take the app on trust.</dd></div>
+      <div><dt>The AI suggests, a person confirms</dt><dd>Every line the AI reads is reviewed before saving, and each quantity says where it came from. It removes the retyping without risking the data.</dd></div>
+      <div><dt>A "Teach" feature instead of waiting for perfect AI</dt><dd>When a new document layout is misread, the user fixes it once and saves it as an example, and future documents in that format read better. The product improves with use.</dd></div>
+      <div><dt>An OCR fallback</dt><dd>If the AI isn't available, the stockroom can keep working.</dd></div>
+      <div><dt>Feed the company's data warehouse, don't become another silo</dt><dd>The app's inventory report pushes to Snowflake on a regular basis, so the data stays up to date and can be compared against what SAP lists. That gives us a way to check overall inventory accuracy in the ERP.</dd></div>
+      <div><dt>Excel export in the existing report layout, one tab per room</dt><dd>It meets people where they already are, and replaced the manual monthly report.</dd></div>
+      <div><dt>Mobile-first, with the camera built in</dt><dd>It's used one-handed in the stockroom, so touch targets are large and photo capture is one tap away.</dd></div>
+    </dl>
+
+    <h2 class="hand sect">what shipped</h2>
+    <figure class="shot wide"><span class="tape" style="left:50%;margin-left:-55px;top:-16px;transform:rotate(-2deg)"></span>
+      <a href="images/inventory-1-search.webp" target="_blank" rel="noopener"><img src="images/inventory-1-search.webp" alt="Desktop screen: a stock search for QSFP showing matching parts with quantities and locations, and Scan and Log receipt buttons" width="1400" height="984"></a>
+      <figcaption class="hand">search stock in seconds, by text or by photo</figcaption></figure>
+    <div class="gallery">
+      <figure class="shot g1"><a href="images/inventory-2-packing-slip.webp" target="_blank" rel="noopener"><img src="images/inventory-2-packing-slip.webp" alt="Screen reviewing three parts the AI read from a packing slip photo, with editable quantities and suggested shelf locations" width="1345" height="2000"></a><figcaption class="hand">review what the AI read from a packing slip</figcaption></figure>
+      <figure class="shot g2"><a href="images/inventory-3-pick-list.webp" target="_blank" rel="noopener"><img src="images/inventory-3-pick-list.webp" alt="Screen reviewing a pick list matched to shelves, with quantities and locations to confirm before removal" width="1319" height="2000"></a><figcaption class="hand">a pick list matched to shelves</figcaption></figure>
+      <figure class="shot g3"><a href="images/inventory-4-history.webp" target="_blank" rel="noopener"><img src="images/inventory-4-history.webp" alt="Audit history ledger listing every receipt and removal with the person, date, PO or ticket and quantity" width="1362" height="2000"></a><figcaption class="hand">an audit trail for every change</figcaption></figure>
+      <figure class="shot g4"><a href="images/inventory-5-phone-stock.webp" target="_blank" rel="noopener"><img src="images/inventory-5-phone-stock.webp" alt="Phone view of the stock search with an export to Excel button" width="780" height="1688"></a><figcaption class="hand">phone view: stock and Excel export</figcaption></figure>
+      <figure class="shot g5"><a href="images/inventory-6-phone-inbound.webp" target="_blank" rel="noopener"><img src="images/inventory-6-phone-inbound.webp" alt="Phone view of inbound receiving, with shipping label photos read into an editable shipment row" width="339" height="2000"></a><figcaption class="hand">phone view: shipping labels into the inbound log</figcaption></figure>
+    </div>
+    <p class="fine">Screens shown with sample data. Branding and company details removed.</p>
+
+    <h2 class="hand sect">outcomes</h2>
+    <!-- ADD REAL NUMBERS HERE when you have them: receiving time per shipment (from X to Y); monthly report hours by hand; number of users and rooms; number of active part numbers. -->
+    <ul class="outcomes">
+      <li><b>One click</b><span>replaced the hand-built monthly inventory report</span></li>
+      <li><b>Full audit trail</b><span>every stock change traced to a person, date, PO and ticket</span></li>
+      <li><b>Live for internal use</b><span>deployed with IT on its own VM, behind single sign-on and with automated tests, after starting as a personal prototype</span></li>
+      <li><b>Handed over</b><span>maintenance docs and a support plan for the teammate who owns it</span></li>
+    </ul>
+
+    <h2 class="hand sect">next steps</h2>
+    <article class="entry e2"><span class="tape" style="right:28px;top:-16px;transform:rotate(4deg)"></span>
+      <p>The next step, which I began working through with IT, is a <strong>dedicated supply chain team iPad</strong> as the primary device for the app. The receiver would take the photos of the needed data and run transaction updates right there on that iPad.</p>
+      <ul>
+        <li>I worked with IT to get the iPad going and to figure out the <strong>security requirements</strong> for how it reaches the web app over the company network.</li>
+        <li>Future plans are to move the core inventory location to our new warehouse. I flagged to IT that we would need <strong>secure Wi-Fi configured at that location</strong> so the iPad can use the app there.</li>
+      </ul>
+    </article>
+
+    <div class="card role">
+      <h2 class="hand">how I worked</h2>
+      <p>I'm in Supply Chain, not software engineering. I found the problem, gathered the requirements, designed the workflows, ran the handover, and made the product and data decisions. I used an AI coding assistant (Claude Code) to write and refactor code, while I directed the design and tested every workflow against real documents.</p>
+      <ul class="chips"><li>Product ownership</li><li>Requirements gathering</li><li>Prioritization</li><li>Stakeholder management</li><li>UX for frontline users</li><li>Process improvement</li><li>Data modeling</li><li>Applied AI, human-in-the-loop</li><li>Node.js</li><li>SQL / PostgreSQL</li><li>Docker</li><li>CI/CD</li><li>Technical documentation</li></ul>
+    </div>
+    <p class="cta"><a class="btn" href="#projects">&larr; All projects</a><a class="btn btn-pri" href="mailto:vivianwanyang@gmail.com">Talk to me about it</a></p>
+  </div>
+</section>
+</template>
+
+</body>
+</html>
